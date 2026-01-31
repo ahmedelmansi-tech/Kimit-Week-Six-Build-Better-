@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./compiledcss.css">
+    <title>FURNITURE</title>
+</head>
+
+<body>
+    <!-- Start Nav -->
+    <nav
+        class="w-full flex px-4 py-2 justify-between items-center text-xl fixed z-999 top-0 left-0 bg-[url(../images/header-bg.png)]">
+
+        <div class="w-32 sm:w-32 md:w-40"><img src="../images/logo.png" alt="logo">
+        </div>
+
+        <!-- Desktop Links -->
+        <ul class="hidden md:flex justify-between gap-2.5 uppercase">
+            <li class="hover:underline underline-offset-8"><a href="#home">Home</a></li>
+            <li class="hover:underline underline-offset-8"><a href="#service">Service</a></li>
+            <li class="hover:underline underline-offset-8"><a href="#about">About</a></li>
+            <li class="hover:underline underline-offset-8"><a href="#shop">Shop</a></li>
+            <li class="hover:underline underline-offset-8"><a href="#contacts">Contacts</a></li>
+        </ul>
+
+
+
+        <div class="hidden md:flex gap-2 items-center md:text-xs">
+            <span class="text-yellow-300">Call Us : +01148058558</span>
+            <button class="flex gap-1 cursor-pointer">
+                <img src="../images//search-icon.png" alt="search">
+                <span>login</span>
+            </button>
+        </div>
+
+        <!-- Hamburger menu -->
+        <button id="hamburgerMenu" class="cursor-pointer md:hidden">
+            <svg class="w-8 h-8 text-black" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                <path
+                    d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z" />
+            </svg>
+        </button>
+
+
+        <!-- Mobile Links -->
+        <ul id="mobileMenu"
+            class="hidden absolute z-50 top-12 left-0 md:hidden flex-col space-y-2.5 bg-[#F1F1F1] w-full p-4 rounded-sm group gap-2 uppercase">
+            <li class="cursor-pointer hover:border-b border-b-black"><a href="#home">Home</a></li>
+            <li class="cursor-pointer hover:border-b border-b-black"><a href="#service">Service</a></li>
+            <li class="cursor-pointer hover:border-b border-b-black"><a href="#about">About</a></li>
+            <li class="cursor-pointer hover:border-b border-b-black"><a href="#shop">Shop</a></li>
+            <li class="cursor-pointer hover:border-b border-b-black"><a href="#contact">Contacts</a></li>
+        </ul>
+    </nav>
+    <!-- End Nav -->
+
+    <!-- Start Hero Section -->
+    <section id="home" class="bg-amber-700 h-screen relative">
+        <img src="../images/banner-bg.png" alt="banner" class="w-full h-full object-cover ">
+
+        <h2 class="uppercase absolute  top-[15%] md:top-[10%] left-1/2 -translate-x-1/2 text-6xl md:text-9xl">
+            furniture</h2>
+
+        <p
+            class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/3 text-sm md:text-lg text-center leading-5 md:leading-6">
+            There are
+            variations
+            of
+            passages of
+            Lorem ipsum dolor sit amet
+            consectetur
+            adipisicing elit.
+            Quis, molestiae!
+        </p>
+
+
+        <!-- Slider -->
+        <div class="absolute w-full top-1/2 -translate-y-1/2 flex px-4 md:px-6 lg:px-9 xl:px-12 justify-between">
+            <div class="size-10 bg-black flex justify-center items-center rounded-full">
+                <img src="../images/left-arrow.png" alt="left" class="cursor-pointer">
+            </div>
+            <div class="size-10 bg-black flex justify-center items-center rounded-full">
+                <img src="../images/left-arrow.png" alt="right" class="rotate-180 cursor-pointer">
+            </div>
+        </div>
+
+        <!-- BUTTON -->
+
+        <div class="absolute left-1/2 -translate-x-1/2 bottom-[10%]">
+            <button class="bg-amber-300 py-2 px-4 md:py-4 md:px-9 rounded-md cursor-pointer">Contact US</button>
+        </div>
+
+    </section>
+    <!-- End Hero Section -->
+
+    <!-- Start Service Section -->
+    <section id="service">
+        <div class="text-center my-14">
+            <h2 class="uppercase font-bold text-2xl md:text-4xl lg:text-6xl mb-3.5">our service</h2>
+            <p class="text-gray-600 text-sm md:text-xl lg:text-xl">there are many variations of passages of
+                lorem ipsom</p>
+        </div>
+        <div
+            class="container mx-auto min-h-52 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-3 px-14 py-8">
+
+
+            <!-- Card (1) -->
+            <div class="w-full flex flex-col p-14 space-y-4 ">
+                <div class="flex flex-col items-center ">
+                    <div>
+                        <img src="../images/icon-1.png" alt="icon1">
+                        <h3 class="uppercase mt-3.5 font-medium">furniture</h3>
+                    </div>
+                </div>
+                <p class=" text-center text-xs md:text-sm">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minus
+                    quod Lorem ipsum dolor sit amet, consectetur adipisicing Lorem ipsum dolor
+                </p>
+
+                <button
+                    class="uppercase text-white font-semibold text-sm py-3 px-2 bg-amber-300 rounded-md cursor-pointer grow-0">read
+                    more</button>
+            </div>
+
+            <!-- Card (2) -->
+            <div class="w-full flex flex-col p-14 space-y-4 ">
+                <div class="flex flex-col items-center ">
+                    <div>
+                        <img src="../images/icon-2.png" alt="icon1">
+                        <h3 class="uppercase mt-3.5 font-medium">home</h3>
+                    </div>
+                </div>
+                <p class=" text-center text-xs md:text-sm">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minus
+                    quod Lorem ipsum dolor sit amet, consectetur adipisicing Lorem ipsum dolor
+                </p>
+
+                <button
+                    class="uppercase text-white font-semibold text-sm py-3 px-2 bg-amber-300 rounded-md cursor-pointer grow-0">read
+                    more</button>
+            </div>
+
+
+            <!-- Card (3) -->
+            <div class="w-full flex flex-col p-14 space-y-4 ">
+                <div class="flex flex-col items-center ">
+                    <div>
+                        <img src="../images/icon-3.png" alt="icon1">
+                        <h3 class="uppercase mt-3.5 font-medium">office</h3>
+                    </div>
+                </div>
+                <p class=" text-center text-xs md:text-sm">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minus
+                    quod Lorem ipsum dolor sit amet, consectetur adipisicing Lorem ipsum dolor
+                </p>
+
+                <button
+                    class="uppercase text-white font-semibold text-sm py-3 px-2 bg-amber-300 rounded-md cursor-pointer grow-0">read
+                    more</button>
+            </div>
+
+            <!-- Card (4) -->
+            <div class="w-full flex flex-col p-14 space-y-4 ">
+                <div class="flex flex-col items-center ">
+                    <div>
+                        <img src="../images/icon-4.png" alt="icon1">
+                        <h3 class="uppercase mt-3.5 font-medium">badroom</h3>
+                    </div>
+                </div>
+                <p class=" text-center text-xs md:text-sm">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minus
+                    quod Lorem ipsum dolor sit amet, consectetur adipisicing Lorem ipsum dolor
+                </p>
+
+                <button
+                    class="uppercase text-white font-semibold text-sm py-3 px-2 bg-amber-300 rounded-md cursor-pointer grow-0">read
+                    more</button>
+            </div>
+    </section>
+    <!-- End Service Section -->
+
+    <!-- Start About Us  -->
+    <section id="about">
+        <div class="container bg-amber-400 mx-auto min-h-52 grid grid-cols-1 md:grid-cols-2 gap-9 px-14 py-32">
+
+            <div class="text-white py-6 mb-12">
+                <h2 class="uppercase mb-8 font-bold text-2xl md:text-4xl lg:text-5xl">about us</h2>
+                <p class="mb-12">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam at dignissimos incidunt
+                    beatae
+                    harum id Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam at dignissimos incidunt
+                    aut ipsa officiis consequatur magnam.
+                    harum id Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam at dignissimos incidunt
+                    aut ipsa officiis consequatur magnam.</p>
+                <button class="uppercase bg-black py-4 px-3 rounded-sm shadow-2xl">read more</button>
+            </div>
+
+            <div class="flex justify-center items-center py-6 px-6">
+                <img src="../images/img-1.png" alt="babybed" class="w-full">
+            </div>
+        </div>
+
+    </section>
+    <!-- End About Us  -->
+
+
+    <!-- Start Our Furniture -->
+    <section>
+        <div class="text-center my-14">
+            <h2 class="uppercase font-bold text-2xl md:text-4xl lg:text-6xl mb-3.5">our furniture</h2>
+            <p class="text-gray-600 text-sm md:text-xl lg:text-xl">there are many variations of passages of
+                lorem ipsom</p>
+        </div>
+        <div class="container mx-auto grid grid-cold-1 md:grid-cols-2 gap-14">
+            <div class="p-8">
+                <div class="">
+                    <img src="../images/img-2.png" alt="furniture1" class="w-full">
+                </div>
+                <h3 class="my-5 text-amber-300 uppercase font-bold">tempor incididunt labore et dolore</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iure, voluptatem. Error nostrum enim ipsum
+                    eos sint atque autem veritatis commodi.</p>
+            </div>
+
+
+            <div class="p-8 ">
+                <div class="">
+                    <img src="../images/img-3.png" alt="furniture2" class="w-full">
+                </div>
+                <h3 class="my-5 text-amber-300 uppercase font-bold">tempor incididunt labore et dolore</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Iure, voluptatem. Error nostrum enim ipsum
+                    eos sint atque autem veritatis commodi.</p>
+            </div>
+        </div>
+    </section>
+    <!-- End Our Furniture -->
+
+    <!-- Start WHO WE ARE -->
+    <section id="about" class="bg-[url(../images/bg-1.png)] p-12">
+        <div class="container text-white flex flex-col items-center gap-8">
+            <h2 class="uppercase text-2xl md:text-4xl lg:text-6xl font-bold">who we are</h2>
+            <p class="uppercase">designers &amp; innovators </p>
+            <p class="text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod assumenda maxime
+                eveniet, sint recusandae
+                repudiandae nulla tenetur blanditiis eaque quam laborum hic exercitationem voluptatem possimus quibusdam
+                fugiat dolores cupiditate nostrum reiciendis? Repellendus distinctio minus quibusdam explicabo
+                reprehenderit commodi perferendis, sed at eius atque! Aliquam eligendi</p>
+            <button class="uppercase bg-black  px-4 py-3 rounded-lg">get a quote</button>
+        </div>
+    </section>
+    <!-- End WHO WE ARE -->
+
+    <!-- Start OUR PROJECTS -->
+
+    <section id="shop">
+        <div class="text-center my-14">
+            <h2 class="uppercase font-bold text-2xl md:text-4xl lg:text-6xl mb-3.5">our projects</h2>
+            <p class="text-gray-600 text-sm md:text-xl lg:text-xl">there are many variations of passages of
+                lorem ipsom</p>
+        </div>
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-14  lg:gap-10">
+                <div class="relative">
+                    <img src="../images/img-4.png" alt="project1" class="w-full">
+                    <span
+                        class="absolute bottom-[10%] left-1/2 -translate-x-1/2 md:text-sm text-white font-semibold uppercase">
+                        modern
+                        home
+                        designe</span>
+                </div>
+
+                <div class="relative">
+                    <img src="../images/img-5.png" alt="project1" class="w-full">
+                    <span
+                        class="absolute bottom-[10%] left-1/2 -translate-x-1/2 md:text-sm  text-white font-semibold uppercase">
+                        modern
+                        home
+                        designe</span>
+                </div>
+
+
+                <div class="relative">
+                    <img src="../images/img-6.png" alt="project1" class="w-full">
+                    <span
+                        class="absolute bottom-[10%] left-1/2 -translate-x-1/2 md:text-sm  text-white font-semibold uppercase">
+                        modern
+                        home
+                        designe</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- END OUR PROJECTS -->
+
+    <!-- START testimonial-->
+    <section id="testimonial">
+        <div class="text-center my-14">
+            <h2 class="uppercase font-semibold text-2xl md:text-4xl lg:text-6xl mb-3.5">what our clients says</h2>
+            <p class="text-gray-600 text-xs md:text-xl lg:text-xl">there are many variations of passages of
+                lorem ipsom</p>
+        </div>
+
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 px-5 gap-6 mb-12">
+                <div class="flex justify-start">
+                    <div class="md:max-w-[55%] border p-5 flex gap-3">
+                        <div class="relative h-fit">
+                            <img src="../images/img-7.png" alt="client1">
+                            <img src="../images/quote-icon.png" alt="quote"
+                                class="absolute left-1/2 bottom-0 -translate-x-1/2 w-4">
+                        </div>
+                        <div>
+                            <h3 class="uppercase">Gary</h3>
+                            <p class="text-gray-600">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum
+                                nam at accusamus et?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex justify-end">
+                    <div class="md:max-w-[55%] border p-5 flex gap-3">
+                        <div class="relative  h-fit">
+                            <img src="../images/img-8.png" alt="client1">
+                            <img src="../images/quote-icon.png" alt="quote"
+                                class="absolute left-1/2 bottom-0 -translate-x-1/2 w-4">
+                        </div>
+                        <div>
+                            <h3 class="uppercase">Gary</h3>
+                            <p class="text-gray-600">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum
+                                nam at accusamus et?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- END testimonial-->
+
+    <!-- START CONTACTS -->
+    <section id="contacts" class="bg-[url(../images/contact-bg.png)] bg-center">
+        <div class="container mx-auto min-h-[50vh] py-10 px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-8">
+                <!-- FORM -->
+                <div>
+                    <h2 class="uppercase font-semibold text-white text-2xl mb-8">contact us</h2>
+                    <form class="flex flex-col gap-6 
+                    [&_input]:w-full
+                    [&_input]:px-3
+                    [&_input]:py-3
+                    [&_input]:bg-white
+                    [&_input]:rounded-lg
+                    [&_input]:outline-none
+                    [&_textarea]:w-full
+                    [&_textarea]:px-3
+                    [&_textarea]:py-3
+                    [&_textarea]:bg-white
+                    [&_textarea]:rounded-lg
+                    [&_textarea]:outline-none
+                    [&_textarea]:resize-none
+                    ">
+                        <input type="text" name="name" placeholder="Name">
+                        <input type="email" name="email" placeholder="E-mail">
+                        <input type="text" name="phone" placeholder="Phone Number">
+                        <textarea name="message" placeholder="Message"></textarea>
+                        <button type="submit"
+                            class="uppercase bg-transparent border border-white px-8 py-2 cursor-pointer rounded-xs md:max-w-1/4 text-gray-500 hover:bg-white hover:text-black hover:border-2 hover:border-black transition-all duration-500 ease-in-out">send</button>
+                    </form>
+                </div>
+                <!-- IMAGE -->
+                <div class="flex items-center border-2 border-black rounded-2xl overflow-hidden">
+                    <img src="../images//img-9.png" alt="contact" class="w-full h-full object-cover">
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+    <!-- END CONTACTS -->
+
+    <!-- START FOOTER -->
+    <section id="footer" class="bg-black/80">
+        <div class="container mx-auto text-white">
+            <!-- first div GRID 4 COl  -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 py-16 px-8 gap-10 md:gap-8">
+                <!-- (1) -->
+                <div class="flex flex-col">
+                    <div class="mb-12">
+                        <img src="../images/footer-logo.png" alt="footerlogo">
+                    </div>
+                    <div>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Pariatur alias aliquid vel eaque
+                            similique ducimus itaque doloremque ullam debitis.</p>
+                    </div>
+                </div>
+                <!-- (2) -->
+                <div class="flex flex-col">
+                    <p class="uppercase font-bold mb-5">
+                        let us help you
+                    </p>
+
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Pariatur alias aliquid vel eaque
+                        similique ducimus itaque doloremque ullam debitis</p>
+
+                </div>
+                <!-- (3) -->
+                <ul class="flex flex-col [&_li]:capitalize">
+                    <h2 class="uppercase font-bold mb-5">information</h2>
+                    <li>about us</li>
+                    <li>careers</li>
+                    <li>sell on news</li>
+                    <li>press &amp; news </li>
+                    <li>competitions</li>
+                    <li>terms &amp; conitions</li>
+                </ul>
+                <!-- (4) -->
+                <div class="flex flex-col">
+                    <h2 class="uppercase font-bold mb-5">
+                        our design
+                    </h2>
+
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Pariatur alias aliquid vel eaque
+                        similique ducimus itaque doloremque ullam debitis</p>
+
+                </div>
+            </div>
+            <!-- Second Div (Subscribe Form) flex (End) -->
+            <div class="px-8 py-8 flex md:justify-end">
+                <form class="flex justify-between w-full border-b-2 border-white md:max-w-[55%] lg:max-w-[40%]">
+                    <input type="emai" placeholder="Enter your email..." class="pb-2.5  outline-none">
+                    <button type="submit" class="uppercase font-bold">subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- END FOOTER -->
+
+    <!-- ------------------------------Cut the tail Ended Here-------------------------------  -->
+    <footer class="py-6 bg-white flex flex-col items-center gap-5">
+        <div class="flex space-x-1.5">
+            <img src="../images//fb-icon.png" alt="facebook">
+            <img src="../images/instagram-icon.png" alt="instagram">
+            <img src="../images/linkedin-icon.png" alt="linkedin">
+            <img src="../images/twitter-icon.png" alt="twitter">
+        </div>
+        <p class="capitalize">2026 all rights reserved design by kimit student</p>
+    </footer>
+
+</body>
+
+<script src="../javascript.js"></script>
+
+</html>
